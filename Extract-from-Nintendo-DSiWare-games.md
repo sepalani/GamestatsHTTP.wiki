@@ -1,0 +1,1 @@
+Find a way to convert it into NDS file format and fallback to the "[Extract from Nintendo DS games](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-Nintendo-DS-games)" method.
