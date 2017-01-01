@@ -10,3 +10,4 @@ This repository aims to summarize knowledge around GameSpy's GamestatsHTTP serve
   - A Nintendo DSiWare game
   - A Nintendo Wii game
   - A Nintendo WiiWare game
+ * [Protocol details](https://github.com/mm201/pkmn-classic-framework/wiki/gamestats2-server#request-encryption)
