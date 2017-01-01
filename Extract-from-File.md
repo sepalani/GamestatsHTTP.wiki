@@ -28,6 +28,9 @@ The first group matches the salt, the second one matches integer constants and t
 
 ### Example (Mario Strikers Charged Football)
 > DbfBialvJznkQWYuOrRa0002282500000ef90000020042db60ecmschargedwii
+
+![](https://github.com/sepalani/GamestatsHTTPList/raw/master/wiki/img/file_new_secret.png)
+
 [Explained here](https://regex101.com/r/6Y6YlR/1)
 
 #### Salt (Group 1)
@@ -55,6 +58,8 @@ If a string is found nearby the game's internal name or the game's secret, it's 
 
 ### Example (Animal Crossing: Wild World)
 > gOAkBaBav5XHlGyUKOOD
+
+![](https://github.com/sepalani/GamestatsHTTPList/raw/master/wiki/img/file_old_secret.png)
 
 #### Salt (Group 1)
 > gOAkBaBav5XHlGyUKOOD
