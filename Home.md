@@ -4,7 +4,7 @@ This repository aims to summarize knowledge around GameSpy's GamestatsHTTP serve
 
 ## Table of Content
  * How to extract secrets from
-  - A file
+  - [A file](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-File)
   - A Nintendo DS game
   - A Nintendo DSi game
   - A Nintendo DSiWare game
