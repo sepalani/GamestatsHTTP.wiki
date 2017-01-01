@@ -1,5 +1,5 @@
 # Prerequisites
-A tool that can extract Wii game filesystem:
+A tool that can extract Nintendo Wii game filesystem:
  - [Dolphin Emulator](https://dolphin-emu.org/) or [Wiimm's ISO Tools](http://wit.wiimm.de/wit/) or [WiiScrubber](https://wiki.gbatemp.net/wiki/WiiScrubber)
 
 # How-to
