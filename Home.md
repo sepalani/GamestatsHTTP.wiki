@@ -6,7 +6,7 @@ This repository aims to summarize knowledge around GameSpy's GamestatsHTTP serve
  * How to extract secrets from
   - [Files](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-File)
   - [Nintendo DS games](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-Nintendo-DS-games)
-  - ~~Nintendo DSi games~~
+  - [Nintendo DSi games](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-Nintendo-DSi-games)
   - [Nintendo DSiWare games](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-Nintendo-DSiWare-games)
   - [Nintendo Wii games](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-Nintendo-Wii-games)
   - [Nintendo WiiWare games](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-Nintendo-WiiWare-games)
