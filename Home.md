@@ -11,3 +11,4 @@ This repository aims to summarize knowledge around GameSpy's GamestatsHTTP serve
   - [Nintendo Wii games](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-Nintendo-Wii-games)
   - [Nintendo WiiWare games](https://github.com/sepalani/GamestatsHTTPList/wiki/Extract-from-Nintendo-WiiWare-games)
  * [Protocol details](https://github.com/mm201/pkmn-classic-framework/wiki/gamestats2-server#request-encryption)
+ * [Encryption methods](https://github.com/sepalani/GamestatsHTTPList/wiki/GamestatsHTTP-encryption-methods)
