@@ -78,16 +78,16 @@ Used by:
      * ```FRFCvNXiZGQgfbWudVoP0003362d0000645b0002000066e03974drmariowii```
    - Onslaught (in **00000001.app** with **LZ11** compression)
      * ```umLAElYFUJQIIiIrtLpt0002473d00005bbf000000101df02aefassultwii```
+ * Most Nintendo DS(i) games
+   - 100 Classic Book Collection (in **arm9.bin**)
+     * ```pWdZhtdSJLlEtsymyOxm0003ea950000572b00020000535f0933otonazenshuds```
+   - Bomberman 2 (in **overlay9_16** with **BLZ** compression)
+     * ```EGPfnpYJkKEOHpbkfqNA000303dd000049eb000002001de15ea8bomberman20ds```
  * Most Nintendo DSiWare games
    - Metal Torrent (in **arm9.bin**)
      * ```YdHEEIVqQMSEzoMEulMY00013005000010f70400000053ae1754gokuidsi```
    - Uno (in **arm9.bin** with **BLZ** compression)
      * ```WOjOBLYqTMVBZAYQJtte0001c40d0000393108000000062f3f37unodsi```
- * Most Nintendo DS games
-   - 100 Classic Book Collection (in **arm9.bin**)
-     * ```pWdZhtdSJLlEtsymyOxm0003ea950000572b00020000535f0933otonazenshuds```
-   - Bomberman 2 (in **overlay9_16** with **BLZ** compression)
-     * ```EGPfnpYJkKEOHpbkfqNA000303dd000049eb000002001de15ea8bomberman20ds```
 
 ## Pattern 1
 An old one that only matches the salt:
