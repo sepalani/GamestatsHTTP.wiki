@@ -13,5 +13,6 @@ Here are keywords you might want to search in all files if it's in an uncommon l
  * http
  * gamestats
  * .asp
+ * _game's internal name_
 
 You can use ```fgrep -lR ".asp" *``` on Linux for example. MadEdit can be used as well.
