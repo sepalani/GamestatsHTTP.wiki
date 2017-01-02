@@ -59,7 +59,7 @@ Used by:
 
 
 # Pattern Matching
-I currently use different regular expressions to match the GamestatsHTTP pieces of informations.
+I currently use different regular expressions to match the GamestatsHTTP pieces of information.
 
 ## Pattern 2
 This is the most common one:
