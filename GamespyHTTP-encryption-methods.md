@@ -1,4 +1,4 @@
-According to the OpenSpyCore requests can be encrypted using one of the following algorithms:
+According to the OpenSpy Core, requests can be encrypted using one of the following algorithms:
 ```C
 ///////////////////////////////////////////////////////////////////////////////
 // GHTTPEncryptionEngine
@@ -19,3 +19,41 @@ typedef enum
 										//    with MATRIXSSL or REVOEXSSL.
 } GHTTPEncryptionEngine;
 ```
+
+## GHTTPEncryptionEngine_None
+No encryption.
+
+Used by:
+ * TODO
+
+
+
+## GHTTPEncryptionEngine_GameSpy
+Use standard GameSpy encryption.
+
+Used by:
+ * TODO
+
+
+
+## GHTTPEncryptionEngine_MatrixSsl
+Use GameSpy Chat server encryption
+
+Used by:
+ * TODO
+
+
+
+## GHTTPEncryptionEngine_RevoEx
+RevoEx stands for Revolution (Nintendo Wii codename) SDK Extension.
+
+Used by:
+ * TODO
+
+
+
+## GHTTPEncryptionEngine_Twl
+TWL stands for Twilight (Nintendo DSi codename).
+
+Used by:
+ * TODO
