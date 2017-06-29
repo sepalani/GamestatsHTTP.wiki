@@ -407,7 +407,7 @@ struct row
   uint32_le unk_0x00; // order? 
   uint32_le pid;
   uint32_le score;
-  uint32_le region;
+  uint32_le region; // Set to 0xFFFFFFFF if pid not found
   uint32_le unk_0x10; // update time?
   uint32_le data_len;
   uint8_t data[0];
@@ -416,8 +416,8 @@ struct row
 struct body
 {
   uint32_le mode;
-  uint32_le row_count;
-  uint32_le unk_0x08;
+  uint32_le row_count; // Transferred rows
+  uint32_le row_total; // Total rows
   struct row rows[0];
 };
 ```
