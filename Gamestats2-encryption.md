@@ -14,7 +14,7 @@ This function is used to encrypt Gamestats2 data payload.
 <table style="width:100%">
   <tr>
     <th>PowerPC assembly code</th>
-    <th>C pseudo code</th> 
+    <th>C++ pseudo code</th> 
   </tr>
   <tr>
     <td valign="top"><pre lang="asm">
@@ -23,7 +23,7 @@ stwu    sp, -0x0030 (sp)
 mflr    r0
 stw     r0, 0x0034 (sp)
 addi    r11, sp, 48
-bl      ->0x803F1310
+bl      -> _savegpr_23 (0x803F1310)
 add     r30, r7, r5
 mr      r23, r3
 addi    r31, r30, 4
@@ -34,7 +34,7 @@ mr      r27, r7
 mr      r4, r31
 li      r28, 0
 li      r3, 8
-bl      ->0x80335390
+bl      -> DWC_Alloc (0x80335390)
 cmpwi   r3, 0
 mr      r29, r3
 bne-    ->0x80354B58
@@ -371,11 +371,11 @@ stb     r7, 0x0001 (r3)
 stb     r0, 0x0002 (r3)
 stb     r28, 0x0003 (r3)
 mr      r3, r29
-bl      ->0x8035DAA4
+bl      -> B64Encode (0x8035DAA4)
 mr      r4, r29
 li      r3, 8
 li      r5, 0
-bl      ->0x80335450
+bl      -> DWC_Free (0x80335450)
 lis     r3, 0xAAAB
 li      r6, 0
 subi    r4, r3, 21845
@@ -393,14 +393,34 @@ add     r0, r5, r0
 rlwinm  r4, r0, 2, 0, 29 (3fffffff)
 stbx    r6, r4, r23
 addi    r11, sp, 48
-bl      ->0x803F135C
+bl      -> _restgpr_23 (0x803F135C)
 lwz     r0, 0x0034 (sp)
 mtlr    r0
 addi    sp, sp, 48
 blr 
     </pre></td>
     <td valign="top"><pre lang="c++">
-// TODO
+int DWCi_EncSessionEncrypt(
+  char* dest,
+  struct data_info* info,
+  uint32_t info_size,
+  char* data,
+  uint32_t data_size
+)
+{
+  _savegpr_23(...);
+  uint32_t total_size = info_size + data_size;
+<br/>  
+  void* ptr = DWC_Alloc(8, total_size);
+  if (ptr == nullptr)
+    goto label_exit;
+<br/>
+  // TODO
+<br/>
+  label_exit:
+  DWC_Free(8, ptr, 0);
+  _restgpr_23(...);
+}
     </pre></td> 
   </tr>
 </table>
