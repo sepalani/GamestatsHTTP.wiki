@@ -217,21 +217,30 @@ subi    r4, r4, 9208
 mtctr   r0
 cmpwi   r5, 0
 ble-    ->0x80354FE8
+<br/>
+; Load key constant X
 lwz     r7, 0x0044 (r4)
 add     r5, r3, r6
+; Load seed
 lwz     r0, -0x343C (r13)
+; Load key constant Y
 lwz     r8, 0x0048 (r4)
 mullw   r0, r7, r0
+; Load key constant Z
 lwz     r7, 0x004C (r4)
 add     r8, r8, r0
 divwu   r0, r8, r7
 mullw   r0, r0, r7
 sub     r0, r8, r0
+; Store seed
 stw     r0, -0x343C (r13)
 rlwinm  r7, r0, 16, 24, 31 (00ff0000)
+; XOR data
 lbz     r0, 0x0004 (r5)
 xor     r0, r0, r7
 stb     r0, 0x0004 (r5)
+<br/>
+; Keep going (x2) - Load key constant X
 lwz     r7, 0x0044 (r4)
 lwz     r0, -0x343C (r13)
 lwz     r8, 0x0048 (r4)
@@ -246,6 +255,8 @@ rlwinm  r7, r0, 16, 24, 31 (00ff0000)
 lbz     r0, 0x0005 (r5)
 xor     r0, r0, r7
 stb     r0, 0x0005 (r5)
+<br/>
+; Keep going (x3) - Load key constant X
 lwz     r7, 0x0044 (r4)
 lwz     r0, -0x343C (r13)
 lwz     r8, 0x0048 (r4)
@@ -260,6 +271,8 @@ rlwinm  r7, r0, 16, 24, 31 (00ff0000)
 lbz     r0, 0x0006 (r5)
 xor     r0, r0, r7
 stb     r0, 0x0006 (r5)
+<br/>
+; Keep going (x4) - Load key constant X
 lwz     r7, 0x0044 (r4)
 lwz     r0, -0x343C (r13)
 lwz     r8, 0x0048 (r4)
@@ -274,6 +287,8 @@ rlwinm  r7, r0, 16, 24, 31 (00ff0000)
 lbz     r0, 0x0007 (r5)
 xor     r0, r0, r7
 stb     r0, 0x0007 (r5)
+<br/>
+; Keep going (x5) - Load key constant X
 lwz     r7, 0x0044 (r4)
 lwz     r0, -0x343C (r13)
 lwz     r8, 0x0048 (r4)
@@ -289,6 +304,8 @@ rlwinm  r7, r7, 16, 24, 31 (00ff0000)
 addi    r6, r6, 8
 xor     r0, r0, r7
 stb     r0, 0x0008 (r5)
+<br/>
+; Keep going (x6) - Load key constant X
 lwz     r7, 0x0044 (r4)
 lwz     r0, -0x343C (r13)
 lwz     r8, 0x0048 (r4)
@@ -303,6 +320,8 @@ rlwinm  r7, r0, 16, 24, 31 (00ff0000)
 lbz     r0, 0x0009 (r5)
 xor     r0, r0, r7
 stb     r0, 0x0009 (r5)
+<br/>
+; Keep going (x7) - Load key constant X
 lwz     r7, 0x0044 (r4)
 lwz     r0, -0x343C (r13)
 lwz     r8, 0x0048 (r4)
@@ -317,6 +336,8 @@ rlwinm  r7, r0, 16, 24, 31 (00ff0000)
 lbz     r0, 0x000A (r5)
 xor     r0, r0, r7
 stb     r0, 0x000A (r5)
+<br/>
+; Keep going (x8) - Load key constant X
 lwz     r7, 0x0044 (r4)
 lwz     r0, -0x343C (r13)
 lwz     r8, 0x0048 (r4)
@@ -331,6 +352,7 @@ rlwinm  r0, r0, 16, 24, 31 (00ff0000)
 lbz     r7, 0x000B (r5)
 xor     r0, r7, r0
 stb     r0, 0x000B (r5)
+<br/>
 bdnz+   ->0x80354E1C
 lis     r8, 0x8049
 sub     r0, r30, r6
@@ -338,6 +360,8 @@ subi    r8, r8, 9208
 mtctr   r0
 cmpw    r6, r30
 bge-    ->0x80355044
+<br/>
+; Keep going (last ones) - Load key constant X
 lwz     r4, 0x0044 (r8)
 add     r5, r3, r6
 lwz     r0, -0x343C (r13)
@@ -354,6 +378,7 @@ rlwinm  r0, r0, 16, 24, 31 (00ff0000)
 lbz     r4, 0x0004 (r5)
 xor     r0, r4, r0
 stb     r0, 0x0004 (r5)
+<br/>
 bdnz+   ->0x80355000
 lis     r5, 0x8049
 addi    r24, r30, 4
@@ -364,6 +389,7 @@ mr      r5, r24
 li      r6, 2
 xor     r28, r28, r0
 rlwinm  r0, r28, 8, 24, 31 (ff000000)
+; Store encoded checksum
 stb     r0, 0 (r3)
 rlwinm  r7, r28, 16, 24, 31 (00ff0000)
 rlwinm  r0, r28, 24, 24, 31 (0000ff00)
