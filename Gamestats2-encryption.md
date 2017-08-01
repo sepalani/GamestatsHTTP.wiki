@@ -435,7 +435,7 @@ int DWCi_EncSessionEncrypt(
 )
 {
   _savegpr_23(...);
-  uint32_t total_size = info_size + data_size;
+  uint32_t total_size = 4 + info_size + data_size;
 <br/>  
   void* ptr = DWC_Alloc(8, total_size);
   if (ptr == nullptr)
